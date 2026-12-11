@@ -1,0 +1,6 @@
+,value
+precision,0.895
+recall,0.81
+f1,0.851
+roc_auc,0.997
+isolation_forest_auc,0.98
